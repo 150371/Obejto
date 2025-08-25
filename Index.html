@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Aventura del Código</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container" id="gameContainer">
+        <h1 class="section-title">La Aventura del Código </h1>
+
+                <div id="start-screen" class="text-center">
+            <p class="text-lg mb-6">¡Bienvenido al Escape Room de Bucles de Java! Para escapar, deberás superar 10 niveles de acertijos sobre los bucles de repetición en Java. En cada nivel, tendrás 3 intentos para responder una pregunta correctamente. ¡Si fallas, la pregunta cambiará! ¡Demuestra tu lógica y escapa!</p>
+            <button id="startButton" class="button-primary">Comenzar Juego</button>
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="bucles_info.html" target="_blank" class="text-blue-400 hover:text-blue-600 underline">Aprende más sobre bucles</a>
+                <a href="Video.html" target="_blank" class="text-blue-400 hover:text-blue-600 underline">Ver Video de Ayuda</a>
+            </div>
+        </div>
+
+                <div id="game-screen" class="hidden">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-6 p-4 bg-gray-700 rounded-lg shadow-inner">
+                <p class="text-xl font-bold mb-2 md:mb-0">Nivel: <span id="levelDisplay" class="text-blue-400">1</span> / 10</p>
+                <p class="text-xl font-bold">Intentos Restantes: <span id="attemptsDisplay" class="text-yellow-400">3</span></p>
+            </div>
+
+            <div class="mb-6 p-6 bg-gray-700 rounded-lg shadow-md">
+                <p id="questionDisplay" class="text-2xl text-center font-semibold mb-4"></p>
+                <p id="hintDisplay" class="text-sm text-center italic text-gray-400 mt-2 hidden">Pista: </p>
+            </div>
+
+            <div class="flex flex-col items-center space-y-4">
+                <input type="text" id="answerInput" placeholder="Escribe tu respuesta aquí..." class="w-full">
+                <div class="flex flex-col md:flex-row space-y-3 md:space-y-0 md:space-x-4 w-full justify-center">
+                    <button id="submitAnswerButton" class="button-primary">Enviar Respuesta</button>
+                    <button id="showHintButton" class="button-primary bg-purple-600 hover:bg-purple-700">Mostrar Pista</button>
+                </div>
+            </div>
+
+            <div id="feedbackDisplay" class="result-box mt-6 hidden"></div>
+        </div>
+
+                <div id="end-screen" class="hidden text-center">
+            <h2 id="endMessage" class="section-title text-green-400"></h2>
+            <p id="finalMessage" class="text-lg mb-6"></p>
+            <button id="restartButton" class="button-primary">Reiniciar Juego</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
